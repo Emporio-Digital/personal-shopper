@@ -171,13 +171,73 @@ export default function PersonalShopperHubPage() {
     {
       name: "São Paulo",
       path: "/personal-shopper/sao-paulo",
-      desc: "Atendimento completo para a capital paulista.",
+      desc: "Atendimento completo para toda a capital paulista.",
       badge: "Rota Expressa"
     },
     {
       name: "Teotônio Vilela",
       path: "/personal-shopper/teotonio-vilela",
-      desc: "Estrutura dedicada para o eixo Sapopemba.",
+      desc: "Estrutura dedicada para o eixo Sapopemba e região.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Avenida Sapopemba",
+      path: "/personal-shopper/avenida-sapopemba",
+      desc: "Atendimento expresso ao longo de todo o corredor Sapopemba.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Carrão",
+      path: "/personal-shopper/carrao",
+      desc: "Cobertura completa para o bairro do Carrão e proximidades.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Guarulhos",
+      path: "/personal-shopper/guarulhos",
+      desc: "Logística ágil e envios diretos para a Grande São Paulo.",
+      badge: "Grande SP"
+    },
+    {
+      name: "Itaquera",
+      path: "/personal-shopper/itaquera",
+      desc: "Assessoria presencial e entrega segura na região de Itaquera.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Jardim Imperador",
+      path: "/personal-shopper/jardim-imperador",
+      desc: "Atendimento personalizado para o Jardim Imperador e adjacências.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Santo André",
+      path: "/personal-shopper/santo-andre",
+      desc: "Envio segurado e rota direta para o Grande ABC.",
+      badge: "ABC Paulista"
+    },
+    {
+      name: "São Bernardo do Campo",
+      path: "/personal-shopper/sao-bernardo-do-campo",
+      desc: "Importação assistida com entrega rápida em São Bernardo.",
+      badge: "ABC Paulista"
+    },
+    {
+      name: "São Caetano do Sul",
+      path: "/personal-shopper/sao-caetano-do-sul",
+      desc: "Atendimento prioritário para São Caetano e região.",
+      badge: "ABC Paulista"
+    },
+    {
+      name: "Tatuapé",
+      path: "/personal-shopper/tatuape",
+      desc: "Serviço exclusivo de compras assistidas para o Tatuapé.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Vila Prudente",
+      path: "/personal-shopper/vila-prudente",
+      desc: "Rota dedicada e envio com seguro para a Vila Prudente.",
       badge: "Zona Leste SP"
     }
   ];

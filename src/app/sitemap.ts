@@ -171,7 +171,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     // =========================================================
-    // 7. HUB PERSONAL SHOPPER (2 PÁGINAS LOCAIS - PRIORIDADE 0.8)
+    // 7. HUB PERSONAL SHOPPER ( PÁGINAS LOCAIS - PRIORIDADE 0.8)
     // =========================================================
     {
       url: 'https://importsparaguai.com.br/personal-shopper/sao-paulo',
@@ -182,6 +182,66 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://importsparaguai.com.br/personal-shopper/teotonio-vilela',
       lastModified: new Date('2026-10-28'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/avenida-sapopemba',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/carrao',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/guarulhos',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/itaquera',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/jardim-imperador',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/santo-andre',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/sao-bernardo-do-campo',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/sao-caetano-do-sul',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/tatuape',
+      lastModified: new Date('2026-11-04'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/personal-shopper/vila-prudente',
+      lastModified: new Date('2026-11-04'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
