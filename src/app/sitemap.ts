@@ -47,7 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     // =========================================================
-    // 3. HUB IPHONE (12 PÁGINAS LOCAIS - PRIORIDADE 0.8)
+    // 3. HUB IPHONE ( PÁGINAS LOCAIS - PRIORIDADE 0.8)
     // =========================================================
     {
       url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/sao-paulo',
@@ -118,6 +118,66 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/vila-prudente',
       lastModified: new Date('2026-10-30'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/alphaville',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/campinas',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/cerquilho',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/faria-lima',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/itaim-bibi',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/moema',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/mogi-das-cruzes',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/morumbi',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/pinheiros',
+      lastModified: new Date('2026-11-10'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-iphone-no-paraguai/ribeirao-preto',
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },

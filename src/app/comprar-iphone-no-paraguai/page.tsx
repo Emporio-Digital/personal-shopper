@@ -239,6 +239,66 @@ export default function ComprarIphoneNoParaguaiPage() {
       path: "/comprar-iphone-no-paraguai/vila-prudente",
       desc: "Assessoria oficial e entrega rápida na região da Vila Prudente.",
       badge: "Zona Leste SP"
+    },
+    {
+      name: "Alphaville",
+      path: "/comprar-iphone-no-paraguai/alphaville",
+      desc: "Logística blindada e entrega segura para condomínios e empresas de Alphaville.",
+      badge: "Grande SP"
+    },
+    {
+      name: "Campinas",
+      path: "/comprar-iphone-no-paraguai/campinas",
+      desc: "Distribuição ágil e envio com seguro total para o polo de Campinas.",
+      badge: "Interior SP"
+    },
+    {
+      name: "Cerquilho",
+      path: "/comprar-iphone-no-paraguai/cerquilho",
+      desc: "Atendimento dedicado e entrega garantida para Cerquilho e região.",
+      badge: "Interior SP"
+    },
+    {
+      name: "Faria Lima",
+      path: "/comprar-iphone-no-paraguai/faria-lima",
+      desc: "Atendimento corporativo e envio expresso para o eixo Faria Lima.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Itaim Bibi",
+      path: "/comprar-iphone-no-paraguai/itaim-bibi",
+      desc: "Logística prioritária de iPhones lacrados para a região do Itaim Bibi.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Moema",
+      path: "/comprar-iphone-no-paraguai/moema",
+      desc: "Envio segurado e suporte direto para clientes e empresas em Moema.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Mogi das Cruzes",
+      path: "/comprar-iphone-no-paraguai/mogi-das-cruzes",
+      desc: "Rota logística expressa para toda a região do Alto Tietê e Mogi.",
+      badge: "Grande SP"
+    },
+    {
+      name: "Morumbi",
+      path: "/comprar-iphone-no-paraguai/morumbi",
+      desc: "Assessoria presencial e entrega blindada em todo o distrito do Morumbi.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Pinheiros",
+      path: "/comprar-iphone-no-paraguai/pinheiros",
+      desc: "Envio rápido com rastreamento ativo para a região de Pinheiros.",
+      badge: "Zona Oeste SP"
+    },
+    {
+      name: "Ribeirão Preto",
+      path: "/comprar-iphone-no-paraguai/ribeirao-preto",
+      desc: "Estrutura dedicada com seguro integral para o polo de Ribeirão Preto.",
+      badge: "Interior SP"
     }
   ];
 
