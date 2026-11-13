@@ -179,6 +179,60 @@ export default function ComprarPerfumesNoParaguaiPage() {
       path: "/comprar-perfumes-no-paraguai/teotonio-vilela",
       desc: "Estrutura dedicada para o eixo Sapopemba.",
       badge: "Zona Leste SP"
+    },
+    {
+      name: "Alphaville",
+      path: "/comprar-perfumes-no-paraguai/alphaville",
+      desc: "Perfumaria de luxo e nicho com envio segurado para Alphaville e região.",
+      badge: "Barueri & Santana"
+    },
+    {
+      name: "Av. Sapopemba",
+      path: "/comprar-perfumes-no-paraguai/av-sapopemba",
+      desc: "Atendimento dedicado e entrega rastreada no eixo da Avenida Sapopemba.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Campinas",
+      path: "/comprar-perfumes-no-paraguai/campinas",
+      desc: "Cotação ao vivo e logística expressa para Campinas e região metropolitana.",
+      badge: "Interior SP"
+    },
+    {
+      name: "Carrão",
+      path: "/comprar-perfumes-no-paraguai/carrao",
+      desc: "Fragrâncias 100% originais com batch code auditado para a Vila Carrão.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Cerquilho",
+      path: "/comprar-perfumes-no-paraguai/cerquilho",
+      desc: "Compra assistida em Ciudad del Este com frete blindado até Cerquilho.",
+      badge: "Interior SP"
+    },
+    {
+      name: "Faria Lima",
+      path: "/comprar-perfumes-no-paraguai/faria-lima",
+      desc: "Curadoria de perfumes importados com entrega rápida no eixo Faria Lima.",
+      badge: "Zona Oeste SP"
+    },
+    {
+      name: "Guarulhos",
+      path: "/comprar-perfumes-no-paraguai/guarulhos",
+      desc: "Envio com seguro integral de carga e proteção anti-impacto para Guarulhos.",
+      badge: "Grande SP"
+    },
+    {
+      name: "Itaim Bibi",
+      path: "/comprar-perfumes-no-paraguai/itaim-bibi",
+      desc: "Grifes e casas árabes lacradas com entrega segura no Itaim Bibi.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Itaquera",
+      path: "/comprar-perfumes-no-paraguai/itaquera",
+      desc: "Assessoria oficial com conferência por vídeo e despacho direto para Itaquera.",
+      badge: "Zona Leste SP"
     }
   ];
 

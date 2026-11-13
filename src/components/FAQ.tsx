@@ -5,12 +5,12 @@ export default function FAQ() {
         {/* Header com respiro refinado */}
         <div className="mb-10 text-left">
           <span className="text-xs font-bold uppercase tracking-widest text-cyan-700 bg-cyan-50/90 border border-cyan-200/70 px-3 py-1 rounded-full inline-block mb-3.5 shadow-2xs">
-            Dúvidas Frequentes • Atendimento Brasil
+            Dúvidas Frequentes
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl text-neutral-950 font-black tracking-tight leading-tight">
-            Perguntas sobre a compra com{" "}
+            Perguntas sobre {" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-600 to-blue-600">
-              Personal Shopper
+              Importação no Paraguai
             </span>
           </h2>
         </div>
@@ -20,7 +20,7 @@ export default function FAQ() {
           {/* FAQ 1 */}
           <details className="group rounded-2xl bg-white border border-neutral-200/80 p-5 sm:p-6 transition-all duration-200 hover:border-cyan-500/50 hover:shadow-md shadow-xs">
             <summary className="flex items-center justify-between cursor-pointer select-none list-none [&::-webkit-details-marker]:hidden font-extrabold text-sm sm:text-base text-neutral-950 gap-4">
-              <span>Como funciona o serviço de personal shopper no Paraguai?</span>
+              <span>Como funciona o serviço de Importação no Paraguai?</span>
               <div className="w-8 h-8 rounded-full border border-neutral-200/90 flex items-center justify-center bg-neutral-50 shrink-0 group-hover:bg-cyan-50 group-open:border-cyan-500 group-open:bg-cyan-50 transition-all">
                 <svg className="w-4 h-4 text-cyan-700 transition-transform duration-300 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7" />

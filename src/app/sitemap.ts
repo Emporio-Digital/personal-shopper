@@ -215,7 +215,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
 
     // =========================================================
-    // 6. HUB PERFUMES (2 PÁGINAS LOCAIS - PRIORIDADE 0.8)
+    // 6. HUB PERFUMES ( PÁGINAS LOCAIS - PRIORIDADE 0.8)
     // =========================================================
     {
       url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/sao-paulo',
@@ -226,6 +226,60 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/teotonio-vilela',
       lastModified: new Date('2026-10-28'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/alphaville',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/av-sapopemba',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/campinas',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/carrao',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/cerquilho',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/faria-lima',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/guarulhos',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/itaim-bibi',
+      lastModified: new Date('2026-11-13'),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: 'https://importsparaguai.com.br/comprar-perfumes-no-paraguai/itaquera',
+      lastModified: new Date('2026-11-13'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },

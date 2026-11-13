@@ -5,17 +5,19 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://importsparaguai.com.br"),
   title: {
-    default: "Personal Shopper Paraguai | Importação Segura",
+    default: "EG Imports Paraguai | Importação Segura do Paraguai",
     template: "%s | EG Imports Paraguai",
   },
-  description: "Compras assistidas e importação direta do Paraguai com máxima segurança, economia e procedência garantida.",
+  description:
+    "Importação direta do Paraguai com a EG Imports Paraguai. Assessoria em iPhones, perfumes, notebooks, cosméticos e personal shopper com envio segurado para todo o Brasil.",
   applicationName: "EG Imports Paraguai",
   alternates: {
     canonical: "https://importsparaguai.com.br/",
   },
   openGraph: {
-    title: "Personal Shopper Paraguai | Importação Segura",
-    description: "Compras assistidas e importação direta do Paraguai com máxima segurança e procedência.",
+    title: "EG Imports Paraguai | Importação Direta e Segura do Paraguai",
+    description:
+      "Importação do Paraguai com a EG Imports Paraguai. iPhones, perfumes, notebooks, cosméticos e personal shopper com procedência garantida e envio segurado.",
     url: "https://importsparaguai.com.br/",
     siteName: "EG Imports Paraguai",
     locale: "pt_BR",
@@ -25,14 +27,15 @@ export const metadata: Metadata = {
         url: "https://importsparaguai.com.br/logo.png",
         width: 800,
         height: 800,
-        alt: "EG Imports Paraguai - Personal Shopper Oficial",
+        alt: "EG Imports Paraguai - Importação Segura do Paraguai",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "EG Imports Paraguai | Personal Shopper & Importação Segura",
-    description: "Compras assistidas e importação direta do Paraguai.",
+    title: "EG Imports Paraguai | Importação Segura do Paraguai",
+    description:
+      "Importação direta do Paraguai com a EG Imports Paraguai: iPhones, perfumes, notebooks, cosméticos e personal shopper com envio segurado.",
   },
   robots: {
     index: true,
@@ -57,7 +60,7 @@ const jsonLdGraph = {
       "@id": "https://importsparaguai.com.br/#website",
       "url": "https://importsparaguai.com.br/",
       "name": "EG Imports Paraguai",
-      "alternateName": ["EG Imports", "Imports Paraguai", "Personal Shopper Paraguai"],
+      "alternateName": ["EG Imports", "Imports Paraguai", "Importação do Paraguai"],
       "inLanguage": "pt-BR",
       "publisher": {
         "@id": "https://egemporiodigital.com.br/#organization"
@@ -71,7 +74,11 @@ const jsonLdGraph = {
       "url": "https://importsparaguai.com.br/",
       "image": "https://importsparaguai.com.br/logo.png",
       "logo": "https://importsparaguai.com.br/logo.png",
-      "description": "Serviço especializado de Personal Shopper, assessoria de compras e importação segura do Paraguai para todo o Brasil.",
+      "telephone": "+5511916053292",
+      "hasMap": "https://share.google/ZEX1CMUlRAKlUPOPu",
+      "sameAs": ["https://share.google/ZEX1CMUlRAKlUPOPu"],
+      "description":
+        "EG Imports Paraguai: assessoria especializada em importação segura do Paraguai, compra assistida de iPhones, perfumes, notebooks, cosméticos e personal shopper em Ciudad del Este com envio segurado para todo o Brasil.",
       "inLanguage": "pt-BR",
       "parentOrganization": {
         "@id": "https://egemporiodigital.com.br/#organization"

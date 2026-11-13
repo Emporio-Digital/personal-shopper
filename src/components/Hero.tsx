@@ -20,7 +20,7 @@ export default function Hero() {
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-600" />
               </span>
               <span className="text-xs font-bold uppercase tracking-wider text-cyan-900">
-                Personal Shopper • Importação Direta
+                EG Imports Paraguai • Importação Direta
               </span>
             </div>
 
@@ -50,7 +50,7 @@ export default function Hero() {
 
                   {/* Badge Flutuante Topo Direita */}
                   <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-neutral-950/60 backdrop-blur-md border border-white/15 shadow-md text-white text-[9px] font-bold flex items-center gap-1">
-                    <span className="text-amber-400">⚡</span> PERSONAL SHOPPER NO PARAGUAI
+                    <span className="text-amber-400">⚡</span> IMPORTAÇÃO NO PARAGUAI
                   </div>
 
                   {/* Card Inferior Slim Idêntico ao Desktop */}
@@ -137,7 +137,7 @@ export default function Hero() {
 
                 {/* Badge Flutuante Topo Direita Sutil */}
                 <div className="absolute top-3.5 right-3.5 px-3 py-1 rounded-lg bg-neutral-950/50 backdrop-blur-md border border-white/15 shadow-md text-white text-[10px] font-bold flex items-center gap-1.5">
-                  <span className="text-amber-400">⚡</span> PERSONAL SHOPPER NO PARAGUAI
+                  <span className="text-amber-400">⚡</span> IMPORTAÇÃO NO PARAGUAI
                 </div>
 
                 {/* Card Inferior Slim Translúcido */}
