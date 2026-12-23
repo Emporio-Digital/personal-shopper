@@ -233,6 +233,72 @@ export default function ComprarPerfumesNoParaguaiPage() {
       path: "/comprar-perfumes-no-paraguai/itaquera",
       desc: "Assessoria oficial com conferência por vídeo e despacho direto para Itaquera.",
       badge: "Zona Leste SP"
+    },
+    {
+      name: "Tatuapé",
+      path: "/comprar-perfumes-no-paraguai/tatuape",
+      desc: "Perfumaria de luxo e nicho com batch code auditado e entrega segurada no Tatuapé.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Moema",
+      path: "/comprar-perfumes-no-paraguai/moema",
+      desc: "Fragrâncias 100% originais com vídeo chamada no balcão e envio rápido para Moema.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Pinheiros",
+      path: "/comprar-perfumes-no-paraguai/pinheiros",
+      desc: "Grifes e perfumes árabes lacrados com frete blindado até Pinheiros e Vila Madalena.",
+      badge: "Zona Oeste SP"
+    },
+    {
+      name: "Morumbi",
+      path: "/comprar-perfumes-no-paraguai/morumbi",
+      desc: "Compra assistida nas importadoras oficiais com entrega segurada no Morumbi e Panamby.",
+      badge: "Zona Sul SP"
+    },
+    {
+      name: "Santo André",
+      path: "/comprar-perfumes-no-paraguai/santo-andre",
+      desc: "Economize até 50% em perfumes originais com seguro integral até Santo André.",
+      badge: "Grande ABC"
+    },
+    {
+      name: "São Bernardo do Campo",
+      path: "/comprar-perfumes-no-paraguai/sao-bernardo",
+      desc: "Auditoria de lote ao vivo e envio anti-impacto direto para São Bernardo do Campo.",
+      badge: "Grande ABC"
+    },
+    {
+      name: "São Caetano do Sul",
+      path: "/comprar-perfumes-no-paraguai/sao-caetano",
+      desc: "Perfumes de designer e nicho com procedência atestada para São Caetano do Sul.",
+      badge: "Grande ABC"
+    },
+    {
+      name: "Vila Prudente",
+      path: "/comprar-perfumes-no-paraguai/vila-prudente",
+      desc: "Envio segurado e conferência presencial de lacre para Vila Prudente e Vila Zelina.",
+      badge: "Zona Leste SP"
+    },
+    {
+      name: "Ribeirão Preto",
+      path: "/comprar-perfumes-no-paraguai/ribeirao-preto",
+      desc: "Cotação em tempo real em Ciudad del Este com despacho segurado para Ribeirão Preto.",
+      badge: "Interior SP"
+    },
+    {
+      name: "Mogi das Cruzes",
+      path: "/comprar-perfumes-no-paraguai/mogi-das-cruzes",
+      desc: "Fragrâncias originais lacradas com envio rastreado para Mogi das Cruzes e Alto Tietê.",
+      badge: "Alto Tietê"
+    },
+    {
+      name: "Jardim Imperador",
+      path: "/comprar-perfumes-no-paraguai/jd-imperador",
+      desc: "Atendimento dedicado com batch code auditado para o Jardim Imperador e Sapopemba.",
+      badge: "Zona Leste SP"
     }
   ];
 
